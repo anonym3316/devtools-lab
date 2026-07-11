@@ -1,0 +1,10 @@
+VMs/
+*.vdi
+*.vbox
+*.vbox-prev
+*.iso
+*.log
+myblog/node_modules/
+myblog/public/
+.DS_Store
+Thumbs.db
